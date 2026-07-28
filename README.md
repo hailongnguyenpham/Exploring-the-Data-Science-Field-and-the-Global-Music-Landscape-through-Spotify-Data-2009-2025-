@@ -1,0 +1,2 @@
+# Exploring-the-Data-Science-Field-and-the-Global-Music-Landscape-through-Spotify-Data-2009-2025-
+This report uses Spotify data from 2009 to 2025 to analyze global music trends through audio features, stream counts, and genres. It applies Data Science methods (data cleaning, visualization, machine learning) to predict popularity and identify regional listening patterns. Findings show pop/hip‑hop dominance, EDM revival.
